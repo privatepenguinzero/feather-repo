@@ -11,6 +11,12 @@
       "iconURL": "https://raw.githubusercontent.com/privatepenguinzero/feather-repo/main/icons/edicola.png",
       "versions": [
         {
+          "version": "0.2.34",
+          "date": "2027-01-01",
+          "downloadURL": "https://raw.githubusercontent.com/privatepenguinzero/feather-repo/main/ipa/edicola-0.2.34.ipa",
+          "size": 3863088
+        },
+        {
           "version": "0.2.33",
           "date": "2026-12-31",
           "downloadURL": "https://raw.githubusercontent.com/privatepenguinzero/feather-repo/main/ipa/edicola-0.2.33.ipa",
@@ -33,20 +39,14 @@
           "date": "2026-12-21",
           "downloadURL": "https://raw.githubusercontent.com/privatepenguinzero/feather-repo/main/ipa/edicola-0.2.27.ipa",
           "size": 3825509
-        },
-        {
-          "version": "0.2.26",
-          "date": "2026-12-17",
-          "downloadURL": "https://raw.githubusercontent.com/privatepenguinzero/feather-repo/main/ipa/edicola-0.2.26.ipa",
-          "size": 3823461
         }
       ],
       "localizedDescription": "Lettore per Miniflux: le notizie dei tuoi feed, a schede, con loghi, riassunti e notifiche.",
       "subtitle": "Lettore per Miniflux: le notizie dei tuoi feed, a schede, con loghi, riassunti e notifiche",
-      "version": "0.2.33",
-      "versionDate": "2026-12-31",
-      "downloadURL": "https://raw.githubusercontent.com/privatepenguinzero/feather-repo/main/ipa/edicola-0.2.33.ipa",
-      "size": 3863089
+      "version": "0.2.34",
+      "versionDate": "2027-01-01",
+      "downloadURL": "https://raw.githubusercontent.com/privatepenguinzero/feather-repo/main/ipa/edicola-0.2.34.ipa",
+      "size": 3863088
     }
   ],
   "news": []
